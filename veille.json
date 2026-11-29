@@ -1,39 +1,57 @@
 {
-  "maj": "2026-11-28T14:42:03.196728+00:00",
+  "maj": "2026-11-29T14:41:36.088776+00:00",
   "categories": {
     "dev": [
       {
-        "titre": "New in Symfony 8.2: Serializer Improvements",
-        "lien": "https://symfony.com/blog/new-in-symfony-8-2-serializer-improvements?utm_source=Symfony%20Blog%20Feed&utm_medium=feed",
+        "titre": "New in Symfony 8.2: Misc Changes (Part 2)",
+        "lien": "https://symfony.com/blog/new-in-symfony-8-2-misc-changes-part-2?utm_source=Symfony%20Blog%20Feed&utm_medium=feed",
         "source": "Symfony",
-        "date": "2026-11-28T12:28:00+00:00"
+        "date": "2026-11-29T13:15:00+00:00"
       },
       {
-        "titre": "Symfony 8.2.0 released",
-        "lien": "https://symfony.com/blog/symfony-8-2-0-released?utm_source=Symfony%20Blog%20Feed&utm_medium=feed",
+        "titre": "A Week of Symfony #1039 (November 23–29, 2026)",
+        "lien": "https://symfony.com/blog/a-week-of-symfony-1039-november-23-29-2026?utm_source=Symfony%20Blog%20Feed&utm_medium=feed",
         "source": "Symfony",
-        "date": "2026-11-28T12:15:30+00:00"
+        "date": "2026-11-29T08:43:00+00:00"
       },
       {
-        "titre": "Symfony UX 4.0 Could Leave Stimulus and Hotwire",
-        "lien": "https://symfony.com/blog/symfony-ux-4-0-could-leave-stimulus-and-hotwire?utm_source=Symfony%20Blog%20Feed&utm_medium=feed",
+        "titre": "New in Symfony 8.2: Misc Changes (Part 1)",
+        "lien": "https://symfony.com/blog/new-in-symfony-8-2-misc-changes-part-1?utm_source=Symfony%20Blog%20Feed&utm_medium=feed",
         "source": "Symfony",
-        "date": "2026-11-28T09:08:00+00:00"
+        "date": "2026-11-29T07:59:00+00:00"
       },
       {
-        "titre": "New in Symfony 8.2: Doctrine improvements",
-        "lien": "https://symfony.com/blog/new-in-symfony-8-2-doctrine-improvements?utm_source=Symfony%20Blog%20Feed&utm_medium=feed",
+        "titre": "New in Symfony 8.2: Mailer and Webhook improvements",
+        "lien": "https://symfony.com/blog/new-in-symfony-8-2-mailer-and-webhook-improvements?utm_source=Symfony%20Blog%20Feed&utm_medium=feed",
         "source": "Symfony",
-        "date": "2026-11-28T08:12:00+00:00"
+        "date": "2026-11-28T17:27:00+00:00"
       },
       {
-        "titre": "usb-rea - Pour faire du reverse engineering d'appareils USB en quelques clics",
-        "lien": "https://korben.info/usb-rea-pilote-linux-gadget-usb.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+        "titre": "Petite histoire du Cambodge",
+        "lien": "https://korben.info/cambodge-histoire-protectorat-khmers-rouges.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
         "source": "Korben",
-        "date": "2026-11-28T07:59:21+00:00"
+        "date": "2026-11-28T16:17:40+00:00"
       }
     ],
     "cyber": [
+      {
+        "titre": "Webz.io launches self-service dark web APIs with free monthly credits",
+        "lien": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
+        "source": "BleepingComputer",
+        "date": "2026-11-29T14:20:29+00:00"
+      },
+      {
+        "titre": "College Board confirms data breach after unauthorized password changes",
+        "lien": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+        "source": "BleepingComputer",
+        "date": "2026-11-28T17:45:59+00:00"
+      },
+      {
+        "titre": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
+        "lien": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+        "source": "BleepingComputer",
+        "date": "2026-11-28T15:32:49+00:00"
+      },
       {
         "titre": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
         "lien": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
@@ -45,56 +63,38 @@
         "lien": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/",
         "source": "BleepingComputer",
         "date": "2026-11-27T19:26:04+00:00"
-      },
-      {
-        "titre": "New Boston Scientific data breach exposes personal, medical info",
-        "lien": "https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/",
-        "source": "BleepingComputer",
-        "date": "2026-11-27T18:57:42+00:00"
-      },
-      {
-        "titre": "Unpatched Cacti zero-day with public PoC gives remote code execution",
-        "lien": "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/",
-        "source": "BleepingComputer",
-        "date": "2026-11-27T17:06:13+00:00"
-      },
-      {
-        "titre": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign",
-        "lien": "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html",
-        "source": "The Hacker News",
-        "date": "2026-11-27T16:36:11+00:00"
       }
     ],
     "composants": [
       {
-        "titre": "$120 wearable LED pin acts as a 'watermark for humans' to fight deepfakes",
-        "lien": "https://www.tomshardware.com/peripherals/wearable-tech/usd120-wearable-led-pin-acts-as-a-watermark-for-humans-to-fight-deepfakes-esp32-s3-powered-protector-flashes-secret-time-synced-light-codes-every-second",
+        "titre": "Melting RTX 5090 cable sets off user’s air quality monitor alarm due to ‘hazardous airborne particles’",
+        "lien": "https://www.tomshardware.com/pc-components/gpus/melting-rtx-5090-cable-sets-off-users-air-quality-monitor-alarm-due-to-hazardous-airborne-particles-alarm-came-too-late-to-save-the-gpu-but-potentially-prevented-a-house-fire",
         "source": "Tom's Hardware",
-        "date": "2026-11-28T14:30:00+00:00"
+        "date": "2026-11-29T14:18:57+00:00"
       },
       {
-        "titre": "Netflix : les meilleures séries comiques de la plateforme pour vous redonner le sourire",
-        "lien": "https://www.numerama.com/pop-culture/2383695-netflix-les-meilleures-series-comiques-de-la-plateforme-pour-vous-redonner-le-sourire.html",
-        "source": "Numerama",
-        "date": "2026-11-28T14:20:00+00:00"
+        "titre": "It’s your last chance to score up to $1,650 off iBuyPower gaming PCs ahead of Cyber Monday",
+        "lien": "https://www.tomshardware.com/desktops/gaming-pcs/its-your-last-chance-to-score-up-to-usd1-650-off-ibuypower-gaming-pcs-ahead-of-cyber-monday-beat-black-friday-week-prices-with-further-cuts-to-pre-built-rigs-with-top-spec-amd-and-nvidia-components",
+        "source": "Tom's Hardware",
+        "date": "2026-11-29T14:12:20+00:00"
       },
       {
-        "titre": "We built the best all-around DIY PC we could from Cyber Monday deals, and it's pretty sweet",
-        "lien": "https://www.tomshardware.com/pc-components/we-built-the-best-all-around-diy-pc-we-could-from-cyber-monday-deals-and-its-pretty-sweet-get-core-ultra-7-270k-plus-cpu-power-and-rx-9070-xt-gaming-prowess-for-less-than-usd2500-this-black-friday-weekend",
+        "titre": "Iran reportedly used Starlink to attack U.S. forces with drones in the Middle East",
+        "lien": "https://www.tomshardware.com/service-providers/network-providers/iran-reportedly-used-starlink-to-attack-u-s-forces-with-drones-in-the-middle-east-analysts-say-washington-hesitant-on-geo-blocking-country-due-to-dissident-use",
         "source": "Tom's Hardware",
-        "date": "2026-11-28T14:09:23+00:00"
+        "date": "2026-11-29T13:40:00+00:00"
       },
       {
-        "titre": "Caveman repurposes old mining rig for local AI, pools 72GB VRAM across mismatched GPUs",
-        "lien": "https://www.tomshardware.com/tech-industry/artificial-intelligence/caveman-repurposes-old-mining-rig-for-local-ai-pools-72gb-vram-across-mismatched-gpus-pcie-x1-slot-hits-just-10-percent-load-while-running-a-120b-model",
+        "titre": "The cheapest Cyber Monday deals on RAM, SSDs, CPUs, and GPUs",
+        "lien": "https://www.tomshardware.com/gift-guides-seasonal-sales/the-cheapest-cyber-monday-deals-on-ram-ssds-cpus-and-gpus-the-lowest-price-on-chips-storage-and-ddr4-and-ddr5-memory-weve-found",
         "source": "Tom's Hardware",
-        "date": "2026-11-28T14:00:00+00:00"
+        "date": "2026-11-29T13:33:01+00:00"
       },
       {
-        "titre": "Save $400 on this RTX 5070 Ti gaming laptop",
-        "lien": "https://www.tomshardware.com/pc-components/save-usd400-on-this-rtx-5070-ti-gaming-laptop-msi-vector-16-hx-ai-with-intel-core-ultra-7-and-16gb-ddr5-ram-drops-to-usd1-599",
+        "titre": "Bilibili creator proves Gigabyte GPU RGB effects cause gaming performance drops",
+        "lien": "https://www.tomshardware.com/pc-components/gpu-drivers/bilibili-creator-proves-gigabyte-gpu-rgb-effects-cause-gaming-performance-drops-gigabyte-china-allegedly-told-investigators-it-fired-the-entire-gcc-team",
         "source": "Tom's Hardware",
-        "date": "2026-11-28T13:39:27+00:00"
+        "date": "2026-11-29T13:00:00+00:00"
       }
     ]
   }
