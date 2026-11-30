@@ -1,100 +1,100 @@
 {
-  "maj": "2026-11-29T14:41:36.088776+00:00",
+  "maj": "2026-11-30T17:40:37.194542+00:00",
   "categories": {
     "dev": [
       {
-        "titre": "New in Symfony 8.2: Misc Changes (Part 2)",
-        "lien": "https://symfony.com/blog/new-in-symfony-8-2-misc-changes-part-2?utm_source=Symfony%20Blog%20Feed&utm_medium=feed",
-        "source": "Symfony",
-        "date": "2026-11-29T13:15:00+00:00"
-      },
-      {
-        "titre": "A Week of Symfony #1039 (November 23–29, 2026)",
-        "lien": "https://symfony.com/blog/a-week-of-symfony-1039-november-23-29-2026?utm_source=Symfony%20Blog%20Feed&utm_medium=feed",
-        "source": "Symfony",
-        "date": "2026-11-29T08:43:00+00:00"
-      },
-      {
-        "titre": "New in Symfony 8.2: Misc Changes (Part 1)",
-        "lien": "https://symfony.com/blog/new-in-symfony-8-2-misc-changes-part-1?utm_source=Symfony%20Blog%20Feed&utm_medium=feed",
-        "source": "Symfony",
-        "date": "2026-11-29T07:59:00+00:00"
-      },
-      {
-        "titre": "New in Symfony 8.2: Mailer and Webhook improvements",
-        "lien": "https://symfony.com/blog/new-in-symfony-8-2-mailer-and-webhook-improvements?utm_source=Symfony%20Blog%20Feed&utm_medium=feed",
-        "source": "Symfony",
-        "date": "2026-11-28T17:27:00+00:00"
-      },
-      {
-        "titre": "Petite histoire du Cambodge",
-        "lien": "https://korben.info/cambodge-histoire-protectorat-khmers-rouges.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+        "titre": "Win4Wine - Le menu Démarrer de XP revient sous Linux",
+        "lien": "https://korben.info/debian-skin-windows-xp.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
         "source": "Korben",
-        "date": "2026-11-28T16:17:40+00:00"
+        "date": "2026-11-30T16:09:57+00:00"
+      },
+      {
+        "titre": "SimCity 2000 en natif sur Mac Silicon, sans Rosetta",
+        "lien": "https://korben.info/jeux-dos-gog-mac-dosbox.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+        "source": "Korben",
+        "date": "2026-11-30T13:11:13+00:00"
+      },
+      {
+        "titre": "Thermal Master P3 Lite - la caméra thermique pour smartphone qui va à l'essentiel",
+        "lien": "https://korben.info/thermal-master-p3-lite-la-camera-thermique-pour-smartphone-qui-va-a-lessentiel.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+        "source": "Korben",
+        "date": "2026-11-30T09:55:56+00:00"
+      },
+      {
+        "titre": "Kapitsa - Le moteur LLM local super rapide pour Apple Silicon",
+        "lien": "https://korben.info/kapitsa-inference-llm-apple-silicon.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+        "source": "Korben",
+        "date": "2026-11-30T07:41:09+00:00"
+      },
+      {
+        "titre": "Bae - Pour vraiment piloter à distance le Monsieur Cuisine de Lidl",
+        "lien": "https://korben.info/monsieur-cuisine-connect-bae-cuisine.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+        "source": "Korben",
+        "date": "2026-11-30T07:11:58+00:00"
       }
     ],
     "cyber": [
       {
-        "titre": "Webz.io launches self-service dark web APIs with free monthly credits",
-        "lien": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
-        "source": "BleepingComputer",
-        "date": "2026-11-29T14:20:29+00:00"
-      },
-      {
-        "titre": "College Board confirms data breach after unauthorized password changes",
-        "lien": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
-        "source": "BleepingComputer",
-        "date": "2026-11-28T17:45:59+00:00"
-      },
-      {
-        "titre": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
-        "lien": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
-        "source": "BleepingComputer",
-        "date": "2026-11-28T15:32:49+00:00"
-      },
-      {
-        "titre": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
-        "lien": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
+        "titre": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
+        "lien": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
         "source": "The Hacker News",
-        "date": "2026-11-28T08:08:11+00:00"
+        "date": "2026-11-30T16:38:52+00:00"
       },
       {
-        "titre": "pCloud confirms password manager hack after suspicious login alerts",
-        "lien": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/",
+        "titre": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
+        "lien": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
         "source": "BleepingComputer",
-        "date": "2026-11-27T19:26:04+00:00"
+        "date": "2026-11-30T16:20:14+00:00"
+      },
+      {
+        "titre": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
+        "lien": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
+        "source": "The Hacker News",
+        "date": "2026-11-30T16:02:56+00:00"
+      },
+      {
+        "titre": "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+        "lien": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
+        "source": "The Hacker News",
+        "date": "2026-11-30T15:16:38+00:00"
+      },
+      {
+        "titre": "AI agents can cut security corners—and you wouldn’t even notice",
+        "lien": "https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/",
+        "source": "BleepingComputer",
+        "date": "2026-11-30T15:01:11+00:00"
       }
     ],
     "composants": [
       {
-        "titre": "Melting RTX 5090 cable sets off user’s air quality monitor alarm due to ‘hazardous airborne particles’",
-        "lien": "https://www.tomshardware.com/pc-components/gpus/melting-rtx-5090-cable-sets-off-users-air-quality-monitor-alarm-due-to-hazardous-airborne-particles-alarm-came-too-late-to-save-the-gpu-but-potentially-prevented-a-house-fire",
+        "titre": "Nab a fast, roomy Crucial P510 PCIe 5.0 with 2 TB of storage for $45 off",
+        "lien": "https://www.tomshardware.com/pc-components/nab-a-fast-roomy-crucial-p510-pcie-5-0-with-2-tb-of-storage-for-usd45-off-just-what-you-need-for-a-collection-of-ever-larger-games",
         "source": "Tom's Hardware",
-        "date": "2026-11-29T14:18:57+00:00"
+        "date": "2026-11-30T17:06:44+00:00"
       },
       {
-        "titre": "It’s your last chance to score up to $1,650 off iBuyPower gaming PCs ahead of Cyber Monday",
-        "lien": "https://www.tomshardware.com/desktops/gaming-pcs/its-your-last-chance-to-score-up-to-usd1-650-off-ibuypower-gaming-pcs-ahead-of-cyber-monday-beat-black-friday-week-prices-with-further-cuts-to-pre-built-rigs-with-top-spec-amd-and-nvidia-components",
-        "source": "Tom's Hardware",
-        "date": "2026-11-29T14:12:20+00:00"
+        "titre": "Essai BMW i3 : la nouvelle Série 3 électrique vaut-elle ses 10 000 € de plus qu’une Tesla Model 3 ?",
+        "lien": "https://www.numerama.com/vroom/2385537-essai-bmw-i3-la-nouvelle-serie-3-electrique-vaut-elle-ses-10-000-e-de-plus-quune-tesla-model-3.html",
+        "source": "Numerama",
+        "date": "2026-11-30T17:00:00+00:00"
       },
       {
-        "titre": "Iran reportedly used Starlink to attack U.S. forces with drones in the Middle East",
-        "lien": "https://www.tomshardware.com/service-providers/network-providers/iran-reportedly-used-starlink-to-attack-u-s-forces-with-drones-in-the-middle-east-analysts-say-washington-hesitant-on-geo-blocking-country-due-to-dissident-use",
-        "source": "Tom's Hardware",
-        "date": "2026-11-29T13:40:00+00:00"
+        "titre": "Cyber Monday : avant que les prix remontent, voici les meilleures offres Amazon, Fnac, Boulanger et Cdiscount (EN DIRECT)",
+        "lien": "https://www.numerama.com/tech/2385563-cyber-monday-les-dernieres-offres-du-black-friday-chez-amazon-fnac-boulanger-et-cdiscount-en-direct.html",
+        "source": "Numerama",
+        "date": "2026-11-30T16:56:26+00:00"
       },
       {
-        "titre": "The cheapest Cyber Monday deals on RAM, SSDs, CPUs, and GPUs",
-        "lien": "https://www.tomshardware.com/gift-guides-seasonal-sales/the-cheapest-cyber-monday-deals-on-ram-ssds-cpus-and-gpus-the-lowest-price-on-chips-storage-and-ddr4-and-ddr5-memory-weve-found",
+        "titre": "MSI Crosshair A16 HX gaming laptop with an RTX 5070 GPU and a Ryzen 9 CPU is $400 off",
+        "lien": "https://www.tomshardware.com/laptops/gaming-laptops/msi-crosshair-a16-hx-gaming-laptop-with-an-rtx-5070-gpu-and-a-ryzen-9-cpu-gets-usd400-off-at-amazon-comes-with-a-free-game",
         "source": "Tom's Hardware",
-        "date": "2026-11-29T13:33:01+00:00"
+        "date": "2026-11-30T16:45:00+00:00"
       },
       {
-        "titre": "Bilibili creator proves Gigabyte GPU RGB effects cause gaming performance drops",
-        "lien": "https://www.tomshardware.com/pc-components/gpu-drivers/bilibili-creator-proves-gigabyte-gpu-rgb-effects-cause-gaming-performance-drops-gigabyte-china-allegedly-told-investigators-it-fired-the-entire-gcc-team",
-        "source": "Tom's Hardware",
-        "date": "2026-11-29T13:00:00+00:00"
+        "titre": "« La seule façon de garantir que tout le monde respecte les règles » : Dario Amodei déroule ses cinq principes pour imposer un rythme aux géants de l’IA",
+        "lien": "https://www.numerama.com/tech/2388089-la-seule-facon-de-garantir-que-tout-le-monde-respecte-les-regles-dario-amodei-deroule-ses-cinq-principes-pour-imposer-un-rythme-aux-geants-de-lia.html",
+        "source": "Numerama",
+        "date": "2026-11-30T16:35:28+00:00"
       }
     ]
   }
