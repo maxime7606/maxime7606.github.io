@@ -1,100 +1,100 @@
 {
-  "maj": "2026-12-03T05:50:07.409898+00:00",
+  "maj": "2026-12-04T06:31:28.766208+00:00",
   "categories": {
     "dev": [
       {
-        "titre": "Test de l'Insta360 Toast, mini cadre photo E-Ink et cadeau de Noël impeccable",
-        "lien": "https://korben.info/test-de-linsta360-toast-mini-cadre-photo-e-ink-et-cadeau-de-noel-impeccable.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+        "titre": "InvisiSpeech - Pour parler à une IA sans bruit",
+        "lien": "https://korben.info/invisispeech-puce-dentaire-ia.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
         "source": "Korben",
-        "date": "2026-12-02T12:07:43+00:00"
+        "date": "2026-12-03T13:46:41+00:00"
       },
       {
-        "titre": "Comix.to va-t-il survivre ? C'est à Cloudflare d'en décider",
-        "lien": "https://korben.info/webtoon-comix-cloudflare-dmca.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+        "titre": "PeerTube v9 - Activez plusieurs nœuds pour tenir la charge",
+        "lien": "https://korben.info/peertube-v9.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
         "source": "Korben",
-        "date": "2026-12-02T09:32:00+00:00"
+        "date": "2026-12-03T13:28:39+00:00"
       },
       {
-        "titre": "Metrolist - YouTube Music sans pub même sur PC et iPhone",
-        "lien": "https://korben.info/metrolist-client-libre-youtube-music.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+        "titre": "Un escroc du phishing trahi par son propre logiciel cracké",
+        "lien": "https://korben.info/operateur-phishing-infecte-son-propre-pc.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
         "source": "Korben",
-        "date": "2026-12-02T08:00:00+00:00"
+        "date": "2026-12-03T13:14:43+00:00"
       },
       {
-        "titre": "Advent of CVE - Le calendrier de l'Avent des hackers",
-        "lien": "https://korben.info/advent-of-cve.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+        "titre": "HakiOS - Pour faire démarrer un vrai iOS sur un smartphone Android",
+        "lien": "https://korben.info/hakios-ios-android-poco.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
         "source": "Korben",
-        "date": "2026-12-02T06:00:00+00:00"
+        "date": "2026-12-03T13:01:56+00:00"
       },
       {
-        "titre": "Test de l'improbable coussin chauffant Mellow de chez Duux",
-        "lien": "https://korben.info/test-de-limprobable-coussin-chauffant-mellow-de-chez-duux.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+        "titre": "Tous les vieux guides d'interface rétro réunis sur un seul site !",
+        "lien": "https://korben.info/guides-style-interface-wichary.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
         "source": "Korben",
-        "date": "2026-12-01T15:32:52+00:00"
+        "date": "2026-12-03T12:11:51+00:00"
       }
     ],
     "cyber": [
       {
-        "titre": "Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems",
-        "lien": "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html",
+        "titre": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
+        "lien": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
         "source": "The Hacker News",
-        "date": "2026-12-03T05:44:47+00:00"
+        "date": "2026-12-04T04:19:14+00:00"
       },
       {
-        "titre": "Osaic Wealth data breach impacts personal info of 3.3 million people",
-        "lien": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/",
+        "titre": "DoorDash discloses data breach caused by AI-powered cyberattack",
+        "lien": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
         "source": "BleepingComputer",
-        "date": "2026-12-02T22:32:39+00:00"
+        "date": "2026-12-04T01:08:48+00:00"
       },
       {
-        "titre": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
-        "lien": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
+        "titre": "Fake Meta Ads Manager apps in App Store stole Facebook accounts",
+        "lien": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/",
         "source": "BleepingComputer",
-        "date": "2026-12-02T21:06:22+00:00"
+        "date": "2026-12-03T22:14:03+00:00"
       },
       {
-        "titre": "New TZRat Android malware silently livestreams victims’ screens",
-        "lien": "https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/",
+        "titre": "American Bar Association battles AI-powered cyberattack",
+        "lien": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
         "source": "BleepingComputer",
-        "date": "2026-12-02T20:57:23+00:00"
+        "date": "2026-12-03T21:39:06+00:00"
       },
       {
-        "titre": "AI pentest tool used to breach ISP’s Linux servers, steal customer data",
-        "lien": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/",
+        "titre": "Critical vBulletin flaw lets attackers run commands without logging in",
+        "lien": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/",
         "source": "BleepingComputer",
-        "date": "2026-12-02T19:30:57+00:00"
+        "date": "2026-12-03T21:04:26+00:00"
       }
     ],
     "composants": [
       {
-        "titre": "HighPoint Rocket 7602L Review: Motherboard speed for two Gen5 SSDs, plus bootable RAID",
-        "lien": "https://www.tomshardware.com/pc-components/ssds/highpoint-rocket-7602l-gen5-ssd-aic-review",
+        "titre": "Congressman accuses Nvidia, Trump of violating constitutional restrictions on GPU export fees to China — ‘They were trying to do something illegal,’ says Gregory Meeks",
+        "lien": "https://www.tomshardware.com/pc-components/gpus/congressman-accuses-nvidia-trump-of-violating-constitutional-restrictions-on-gpu-export-fees-to-china-they-were-trying-to-do-something-illegal-says-gregory-meeks",
         "source": "Tom's Hardware",
-        "date": "2026-12-02T22:27:51+00:00"
+        "date": "2026-12-03T21:00:00+00:00"
       },
       {
-        "titre": "Leaked AMD Zen 6 'Olympic Ridge' overclocking features reveal per-chiplet control and individual core clock floors — potentially significant features for stability and higher overclocking limits",
-        "lien": "https://www.tomshardware.com/pc-components/cpus/leaked-amd-zen-6-olympic-ridge-overclocking-features-reveal-per-chiplet-control-and-individual-core-clock-floors-potentially-significant-features-for-stability-and-higher-overclocking-limits",
+        "titre": "Cloudflare accelerates full shift to post-quantum encryption amid AI-driven cracking fears — TLS certificates to be replaced with quantum-safe Merkle Tree Certificates in 2027",
+        "lien": "https://www.tomshardware.com/tech-industry/cyber-security/cloudflare-accelerates-full-shift-to-post-quantum-encryption-amid-ai-driven-cracking-fears-tls-certificates-to-be-replaced-with-quantum-safe-merkle-tree-certificates-in-2027",
         "source": "Tom's Hardware",
-        "date": "2026-12-02T21:30:00+00:00"
+        "date": "2026-12-03T19:19:11+00:00"
       },
       {
-        "titre": "AMD CTO says high RAM prices ‘will free up more memory for servers’ as desktop PC market declines",
-        "lien": "https://www.tomshardware.com/pc-components/cpus/amd-cto-says-high-ram-prices-will-free-up-for-memory-for-servers-as-desktop-pc-market-declines-warns-of-decline-across-its-entire-set-of-skus-due-to-memory-shortage",
-        "source": "Tom's Hardware",
-        "date": "2026-12-02T21:00:00+00:00"
-      },
-      {
-        "titre": "Sur LCP, cette neuropsychologue nous explique qu’une réponse d’IA a « de fortes chances » d’être fausse : merci, mais on n’est plus en 2022",
-        "lien": "https://www.numerama.com/tech/2390287-sur-lcp-cette-neuropsychologue-nous-explique-quune-reponse-dia-a-de-fortes-chances-detre-fausse-merci-mais-on-nest-plus-en-2022.html",
+        "titre": "Un contrat à 120 vols et une fusée géante qui n’a jamais décollé : le pari d’Amazon Leo pour rattraper Starlink",
+        "lien": "https://www.numerama.com/sciences/2391201-un-contrat-a-120-vols-et-une-fusee-geante-qui-na-jamais-decolle-le-pari-damazon-leo-pour-rattraper-starlink.html",
         "source": "Numerama",
-        "date": "2026-12-02T20:20:38+00:00"
+        "date": "2026-12-03T18:04:27+00:00"
       },
       {
-        "titre": "Iran threatens to attack AI data centers; disgruntled US residents send addresses of facilities to target",
-        "lien": "https://www.tomshardware.com/tech-industry/data-centers/iran-threatens-to-attack-ai-data-centers-disgruntled-us-residents-send-addresses-to-facilities-to-target-users-pitch-sites-in-texas-arizona-ohio-and-louisiana",
-        "source": "Tom's Hardware",
-        "date": "2026-12-02T17:38:11+00:00"
+        "titre": "Pourquoi Renault tourne le dos aux batteries sodium-ion au profit d’une chimie sans cobalt",
+        "lien": "https://www.numerama.com/vroom/2391463-pourquoi-renault-tourne-le-dos-aux-batteries-sodium-ion-au-profit-dune-chimie-sans-cobalt.html",
+        "source": "Numerama",
+        "date": "2026-12-03T17:20:00+00:00"
+      },
+      {
+        "titre": "En attendant Avengers: Doomsday, on vous résume Captain America: First Avenger",
+        "lien": "https://www.numerama.com/pop-culture/2389465-en-attendant-avengers-doomsday-on-vous-resume-captain-america-first-avenger.html",
+        "source": "Numerama",
+        "date": "2026-12-03T17:00:00+00:00"
       }
     ]
   }
