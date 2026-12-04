@@ -8,23 +8,19 @@ from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
 
 # categorie -> liste de (nom affiché, URL du flux)
+# Peu de sources, mais officielles ou spécialisées.
 FLUX = {
     "dev": [
         ("Symfony", "https://feeds.feedburner.com/symfony/blog"),
-        ("Korben", "https://korben.info/feed"),
+        ("PHP.net", "https://www.php.net/feed.atom"),
     ],
     "cyber": [
         ("CERT-FR", "https://www.cert.ssi.gouv.fr/alerte/feed/"),
         ("BleepingComputer", "https://www.bleepingcomputer.com/feed/"),
-        ("The Hacker News", "https://feeds.feedburner.com/TheHackersNews"),
-    ],
-    "composants": [
-        ("Tom's Hardware", "https://www.tomshardware.com/feeds/all"),
-        ("Numerama", "https://www.numerama.com/feed/"),
     ],
 }
 
-PAR_CATEGORIE = 5      # nombre d'articles gardés par catégorie
+PAR_CATEGORIE = 3      # nombre d'articles gardés par thème
 PAR_FLUX = 5           # nombre d'articles lus par flux
 ATOM = "{http://www.w3.org/2005/Atom}"
 
@@ -77,20 +73,30 @@ def lire_flux(nom, url):
     return resultat
 
 
+def choisir(par_source):
+    """Garde PAR_CATEGORIE articles : le plus récent de chaque source d'abord,
+    puis les plus récents restants. Résultat trié du plus récent au plus ancien."""
+    gardes = [liste[0] for liste in par_source if liste]
+    reste = [a for liste in par_source for a in liste[1:]]
+    reste.sort(key=lambda a: a["date"] or "", reverse=True)
+    gardes = (gardes + reste)[:PAR_CATEGORIE]
+    gardes.sort(key=lambda a: a["date"] or "", reverse=True)
+    return gardes
+
+
 def main():
     sortie = {"maj": datetime.now(timezone.utc).isoformat(), "categories": {}}
     for categorie, flux in FLUX.items():
-        articles = []
+        par_source = []
         for nom, url in flux:
             try:
                 trouves = lire_flux(nom, url)
                 print(f"OK     {nom}: {len(trouves)} articles")
-                articles += trouves
+                trouves.sort(key=lambda a: a["date"] or "", reverse=True)
+                par_source.append(trouves)
             except Exception as e:
                 print(f"ERREUR {nom}: {e}")
-        # plus récents d'abord ; les articles sans date vont à la fin
-        articles.sort(key=lambda a: a["date"] or "", reverse=True)
-        sortie["categories"][categorie] = articles[:PAR_CATEGORIE]
+        sortie["categories"][categorie] = choisir(par_source)
 
     with open("veille.json", "w", encoding="utf-8") as f:
         json.dump(sortie, f, ensure_ascii=False, indent=2)
