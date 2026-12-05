@@ -1,18 +1,18 @@
 {
-  "maj": "2026-12-04T08:41:15.706982+00:00",
+  "maj": "2026-12-05T14:51:05.514803+00:00",
   "categories": {
     "dev": [
+      {
+        "titre": "How SymfonyCloud protected you from the recent nginx and PHP CVEs",
+        "lien": "https://symfony.com/blog/how-symfonycloud-protected-you-from-the-recent-nginx-and-php-cves?utm_source=Symfony%20Blog%20Feed&utm_medium=feed",
+        "source": "Symfony",
+        "date": "2026-12-04T14:30:00+00:00"
+      },
       {
         "titre": "Building an interactive AI app with Symfony and SymfonyCloud",
         "lien": "https://symfony.com/blog/building-an-interactive-ai-app-with-symfony-and-symfonycloud?utm_source=Symfony%20Blog%20Feed&utm_medium=feed",
         "source": "Symfony",
         "date": "2026-12-04T07:45:00+00:00"
-      },
-      {
-        "titre": "Symfony 8.2 Showcase: One App, Three Versions",
-        "lien": "https://symfony.com/blog/symfony-8-2-showcase-one-app-three-versions?utm_source=Symfony%20Blog%20Feed&utm_medium=feed",
-        "source": "Symfony",
-        "date": "2026-12-03T10:45:00+00:00"
       },
       {
         "titre": "phpday 2027 - Call for Papers",
@@ -23,16 +23,16 @@
     ],
     "cyber": [
       {
-        "titre": "Woolworths discloses data breach affecting 14 million Australians",
-        "lien": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
+        "titre": "CTM360: Fake Google Play and App Store pages push casino scams",
+        "lien": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
         "source": "BleepingComputer",
-        "date": "2026-12-04T08:38:40+00:00"
+        "date": "2026-12-05T14:10:19+00:00"
       },
       {
-        "titre": "Hackers exploit new Acronis Backup vulnerability in the wild",
-        "lien": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
+        "titre": "G.SKILL website hacked to distribute malware in software downloads",
+        "lien": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
         "source": "BleepingComputer",
-        "date": "2026-12-04T07:37:14+00:00"
+        "date": "2026-12-04T21:56:42+00:00"
       },
       {
         "titre": "[MàJ] Vulnérabilités affectant OpenPrinting CUPS (27 septembre 2024)",
