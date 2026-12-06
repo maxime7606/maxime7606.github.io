@@ -1,18 +1,18 @@
 {
-  "maj": "2026-12-05T14:51:05.514803+00:00",
+  "maj": "2026-12-06T14:49:38.834675+00:00",
   "categories": {
     "dev": [
+      {
+        "titre": "A Week of Symfony #1040 (November 30 – December 6, 2026)",
+        "lien": "https://symfony.com/blog/a-week-of-symfony-1040-november-30-december-6-2026?utm_source=Symfony%20Blog%20Feed&utm_medium=feed",
+        "source": "Symfony",
+        "date": "2026-12-06T08:26:00+00:00"
+      },
       {
         "titre": "How SymfonyCloud protected you from the recent nginx and PHP CVEs",
         "lien": "https://symfony.com/blog/how-symfonycloud-protected-you-from-the-recent-nginx-and-php-cves?utm_source=Symfony%20Blog%20Feed&utm_medium=feed",
         "source": "Symfony",
         "date": "2026-12-04T14:30:00+00:00"
-      },
-      {
-        "titre": "Building an interactive AI app with Symfony and SymfonyCloud",
-        "lien": "https://symfony.com/blog/building-an-interactive-ai-app-with-symfony-and-symfonycloud?utm_source=Symfony%20Blog%20Feed&utm_medium=feed",
-        "source": "Symfony",
-        "date": "2026-12-04T07:45:00+00:00"
       },
       {
         "titre": "phpday 2027 - Call for Papers",
@@ -23,16 +23,16 @@
     ],
     "cyber": [
       {
-        "titre": "CTM360: Fake Google Play and App Store pages push casino scams",
-        "lien": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
+        "titre": "Mixpanel discloses new security breach impacting customers",
+        "lien": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
         "source": "BleepingComputer",
-        "date": "2026-12-05T14:10:19+00:00"
+        "date": "2026-12-05T20:33:30+00:00"
       },
       {
-        "titre": "G.SKILL website hacked to distribute malware in software downloads",
-        "lien": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+        "titre": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+        "lien": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
         "source": "BleepingComputer",
-        "date": "2026-12-04T21:56:42+00:00"
+        "date": "2026-12-05T19:29:11+00:00"
       },
       {
         "titre": "[MàJ] Vulnérabilités affectant OpenPrinting CUPS (27 septembre 2024)",
