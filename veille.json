@@ -1,18 +1,18 @@
 {
-  "maj": "2026-12-06T14:49:38.834675+00:00",
+  "maj": "2026-12-07T17:46:42.608379+00:00",
   "categories": {
     "dev": [
+      {
+        "titre": "Symfony AI & MCP Hackathon: Results and Winners",
+        "lien": "https://symfony.com/blog/symfony-ai-and-mcp-hackathon-results-and-winners?utm_source=Symfony%20Blog%20Feed&utm_medium=feed",
+        "source": "Symfony",
+        "date": "2026-12-07T07:11:00+00:00"
+      },
       {
         "titre": "A Week of Symfony #1040 (November 30 – December 6, 2026)",
         "lien": "https://symfony.com/blog/a-week-of-symfony-1040-november-30-december-6-2026?utm_source=Symfony%20Blog%20Feed&utm_medium=feed",
         "source": "Symfony",
         "date": "2026-12-06T08:26:00+00:00"
-      },
-      {
-        "titre": "How SymfonyCloud protected you from the recent nginx and PHP CVEs",
-        "lien": "https://symfony.com/blog/how-symfonycloud-protected-you-from-the-recent-nginx-and-php-cves?utm_source=Symfony%20Blog%20Feed&utm_medium=feed",
-        "source": "Symfony",
-        "date": "2026-12-04T14:30:00+00:00"
       },
       {
         "titre": "phpday 2027 - Call for Papers",
@@ -23,22 +23,22 @@
     ],
     "cyber": [
       {
-        "titre": "Mixpanel discloses new security breach impacting customers",
-        "lien": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+        "titre": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
+        "lien": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
         "source": "BleepingComputer",
-        "date": "2026-12-05T20:33:30+00:00"
+        "date": "2026-12-07T15:00:10+00:00"
       },
       {
-        "titre": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
-        "lien": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+        "titre": "DoorDash hack allegedly exposed 274 million email addresses",
+        "lien": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
         "source": "BleepingComputer",
-        "date": "2026-12-05T19:29:11+00:00"
+        "date": "2026-12-07T14:51:42+00:00"
       },
       {
-        "titre": "[MàJ] Vulnérabilités affectant OpenPrinting CUPS (27 septembre 2024)",
-        "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2024-ALE-012/",
+        "titre": "Exploitations de vulnérabilités dans Ivanti Cloud Services Appliance (CSA) (22 octobre 2024)",
+        "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2024-ALE-013/",
         "source": "CERT-FR",
-        "date": "2024-09-27T00:00:00+00:00"
+        "date": "2024-10-22T00:00:00+00:00"
       }
     ]
   }
