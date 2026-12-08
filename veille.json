@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-07T17:46:42.608379+00:00",
+  "maj": "2026-12-08T17:23:00.300589+00:00",
   "categories": {
     "dev": [
       {
@@ -23,16 +23,16 @@
     ],
     "cyber": [
       {
-        "titre": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
-        "lien": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
+        "titre": "Nestlé investigates cyberattack claimed by two hacking groups",
+        "lien": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
         "source": "BleepingComputer",
-        "date": "2026-12-07T15:00:10+00:00"
+        "date": "2026-12-08T16:41:24+00:00"
       },
       {
-        "titre": "DoorDash hack allegedly exposed 274 million email addresses",
-        "lien": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
+        "titre": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
+        "lien": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/",
         "source": "BleepingComputer",
-        "date": "2026-12-07T14:51:42+00:00"
+        "date": "2026-12-08T15:01:11+00:00"
       },
       {
         "titre": "Exploitations de vulnérabilités dans Ivanti Cloud Services Appliance (CSA) (22 octobre 2024)",
