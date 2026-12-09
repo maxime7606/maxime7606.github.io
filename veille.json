@@ -1,18 +1,18 @@
 {
-  "maj": "2026-12-08T17:23:00.300589+00:00",
+  "maj": "2026-12-09T19:35:45.142316+00:00",
   "categories": {
     "dev": [
+      {
+        "titre": "Case Study: Picture perfect operations: How Symfony UX powers global photo booth logistics at KRUU",
+        "lien": "https://symfony.com/blog/case-study-picture-perfect-operations-how-symfony-ux-powers-global-photo-booth-logistics-at-kruu?utm_source=Symfony%20Blog%20Feed&utm_medium=feed",
+        "source": "Symfony",
+        "date": "2026-12-07T09:44:00+00:00"
+      },
       {
         "titre": "Symfony AI & MCP Hackathon: Results and Winners",
         "lien": "https://symfony.com/blog/symfony-ai-and-mcp-hackathon-results-and-winners?utm_source=Symfony%20Blog%20Feed&utm_medium=feed",
         "source": "Symfony",
         "date": "2026-12-07T07:11:00+00:00"
-      },
-      {
-        "titre": "A Week of Symfony #1040 (November 30 – December 6, 2026)",
-        "lien": "https://symfony.com/blog/a-week-of-symfony-1040-november-30-december-6-2026?utm_source=Symfony%20Blog%20Feed&utm_medium=feed",
-        "source": "Symfony",
-        "date": "2026-12-06T08:26:00+00:00"
       },
       {
         "titre": "phpday 2027 - Call for Papers",
@@ -23,22 +23,22 @@
     ],
     "cyber": [
       {
-        "titre": "Nestlé investigates cyberattack claimed by two hacking groups",
-        "lien": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
+        "titre": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
+        "lien": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
         "source": "BleepingComputer",
-        "date": "2026-12-08T16:41:24+00:00"
+        "date": "2026-12-09T15:52:58+00:00"
       },
       {
-        "titre": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
-        "lien": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/",
+        "titre": "What Social Engineering Attacks in 2026 Taught Us About Identity Security",
+        "lien": "https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/",
         "source": "BleepingComputer",
-        "date": "2026-12-08T15:01:11+00:00"
+        "date": "2026-12-09T15:01:11+00:00"
       },
       {
-        "titre": "Exploitations de vulnérabilités dans Ivanti Cloud Services Appliance (CSA) (22 octobre 2024)",
-        "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2024-ALE-013/",
+        "titre": "[MàJ] Multiples vulnérabilités dans Fortinet FortiManager (23 octobre 2024)",
+        "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2024-ALE-014/",
         "source": "CERT-FR",
-        "date": "2024-10-22T00:00:00+00:00"
+        "date": "2024-10-23T00:00:00+00:00"
       }
     ]
   }
