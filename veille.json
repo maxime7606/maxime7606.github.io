@@ -1,18 +1,18 @@
 {
-  "maj": "2026-12-10T21:34:27.254648+00:00",
+  "maj": "2026-12-11T22:36:32.373288+00:00",
   "categories": {
     "dev": [
+      {
+        "titre": "Symfony UX 3.9.0 and 2.36.4 released",
+        "lien": "https://symfony.com/blog/symfony-ux-3-9-0-and-2-36-4-released?utm_source=Symfony%20Blog%20Feed&utm_medium=feed",
+        "source": "Symfony",
+        "date": "2026-12-11T11:14:00+00:00"
+      },
       {
         "titre": "Symfony 8.2.1 released",
         "lien": "https://symfony.com/blog/symfony-8-2-1-released?utm_source=Symfony%20Blog%20Feed&utm_medium=feed",
         "source": "Symfony",
         "date": "2026-12-10T12:20:50+00:00"
-      },
-      {
-        "titre": "Symfony 8.1.14 released",
-        "lien": "https://symfony.com/blog/symfony-8-1-14-released?utm_source=Symfony%20Blog%20Feed&utm_medium=feed",
-        "source": "Symfony",
-        "date": "2026-12-10T12:15:52+00:00"
       },
       {
         "titre": "Balcan PHP 2027",
@@ -23,16 +23,16 @@
     ],
     "cyber": [
       {
-        "titre": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
-        "lien": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
+        "titre": "Ryanair data breach at payment provider impacts 500,000 passengers",
+        "lien": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
         "source": "BleepingComputer",
-        "date": "2026-12-10T20:18:19+00:00"
+        "date": "2026-12-11T20:16:48+00:00"
       },
       {
-        "titre": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
-        "lien": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/",
+        "titre": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
+        "lien": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
         "source": "BleepingComputer",
-        "date": "2026-12-10T19:39:59+00:00"
+        "date": "2026-12-11T19:28:28+00:00"
       },
       {
         "titre": "[MàJ] Vulnérabilité dans les produits Ivanti (09 janvier 2025)",
