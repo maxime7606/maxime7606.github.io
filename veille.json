@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-11T22:36:32.373288+00:00",
+  "maj": "2026-12-12T21:12:29.001695+00:00",
   "categories": {
     "dev": [
       {
@@ -23,16 +23,16 @@
     ],
     "cyber": [
       {
-        "titre": "Ryanair data breach at payment provider impacts 500,000 passengers",
-        "lien": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
+        "titre": "EVE Online data breach exposes players' real-world identities",
+        "lien": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
         "source": "BleepingComputer",
-        "date": "2026-12-11T20:16:48+00:00"
+        "date": "2026-12-12T17:50:56+00:00"
       },
       {
-        "titre": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
-        "lien": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
+        "titre": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+        "lien": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
         "source": "BleepingComputer",
-        "date": "2026-12-11T19:28:28+00:00"
+        "date": "2026-12-12T15:16:54+00:00"
       },
       {
         "titre": "[MàJ] Vulnérabilité dans les produits Ivanti (09 janvier 2025)",
