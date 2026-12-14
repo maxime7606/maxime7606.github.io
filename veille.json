@@ -1,18 +1,18 @@
 {
-  "maj": "2026-12-13T20:33:21.007947+00:00",
+  "maj": "2026-12-14T23:47:15.761114+00:00",
   "categories": {
     "dev": [
+      {
+        "titre": "SymfonyOnline January 2027: 30 days until!",
+        "lien": "https://symfony.com/blog/symfonyonline-january-2027-30-days-until?utm_source=Symfony%20Blog%20Feed&utm_medium=feed",
+        "source": "Symfony",
+        "date": "2026-12-14T14:18:00+00:00"
+      },
       {
         "titre": "A Week of Symfony #1041 (December 7–13, 2026)",
         "lien": "https://symfony.com/blog/a-week-of-symfony-1041-december-7-13-2026?utm_source=Symfony%20Blog%20Feed&utm_medium=feed",
         "source": "Symfony",
         "date": "2026-12-13T08:10:00+00:00"
-      },
-      {
-        "titre": "Symfony UX 3.9.0 and 2.36.4 released",
-        "lien": "https://symfony.com/blog/symfony-ux-3-9-0-and-2-36-4-released?utm_source=Symfony%20Blog%20Feed&utm_medium=feed",
-        "source": "Symfony",
-        "date": "2026-12-11T11:14:00+00:00"
       },
       {
         "titre": "Balcan PHP 2027",
@@ -23,16 +23,16 @@
     ],
     "cyber": [
       {
-        "titre": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
-        "lien": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
+        "titre": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
+        "lien": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
         "source": "BleepingComputer",
-        "date": "2026-12-13T15:26:13+00:00"
+        "date": "2026-12-14T21:56:54+00:00"
       },
       {
-        "titre": "EVE Online data breach exposes players' real-world identities",
-        "lien": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+        "titre": "Official Windows Mailbird installer compromised to push malware",
+        "lien": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
         "source": "BleepingComputer",
-        "date": "2026-12-12T17:50:56+00:00"
+        "date": "2026-12-14T20:59:49+00:00"
       },
       {
         "titre": "[MàJ] Vulnérabilité dans les produits Ivanti (09 janvier 2025)",
