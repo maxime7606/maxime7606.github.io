@@ -1,18 +1,18 @@
 {
-  "maj": "2026-12-16T01:42:03.747937+00:00",
+  "maj": "2026-12-16T16:27:06.053240+00:00",
   "categories": {
     "dev": [
       {
-        "titre": "SymfonyOnline January 2027: 30 days until!",
-        "lien": "https://symfony.com/blog/symfonyonline-january-2027-30-days-until?utm_source=Symfony%20Blog%20Feed&utm_medium=feed",
+        "titre": "Symfony UX 3.9.1 and 2.36.5 released",
+        "lien": "https://symfony.com/blog/symfony-ux-3-9-1-and-2-36-5-released?utm_source=Symfony%20Blog%20Feed&utm_medium=feed",
         "source": "Symfony",
-        "date": "2026-12-14T14:18:00+00:00"
+        "date": "2026-12-16T10:41:00+00:00"
       },
       {
-        "titre": "A Week of Symfony #1041 (December 7–13, 2026)",
-        "lien": "https://symfony.com/blog/a-week-of-symfony-1041-december-7-13-2026?utm_source=Symfony%20Blog%20Feed&utm_medium=feed",
+        "titre": "CVE-2026-153407 Information Disclosure in symfony/ux-live-component via the Fingerprint of Child Components",
+        "lien": "https://symfony.com/blog/cve-2026-153407-information-disclosure-in-symfony-ux-live-component-via-the-fingerprint-of-child-components?utm_source=Symfony%20Blog%20Feed&utm_medium=feed",
         "source": "Symfony",
-        "date": "2026-12-13T08:10:00+00:00"
+        "date": "2026-12-16T10:33:26+00:00"
       },
       {
         "titre": "Balcan PHP 2027",
@@ -23,16 +23,16 @@
     ],
     "cyber": [
       {
-        "titre": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
-        "lien": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
+        "titre": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
+        "lien": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
         "source": "BleepingComputer",
-        "date": "2026-12-15T20:53:52+00:00"
+        "date": "2026-12-16T15:28:51+00:00"
       },
       {
-        "titre": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
-        "lien": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
+        "titre": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
+        "lien": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
         "source": "BleepingComputer",
-        "date": "2026-12-15T20:00:03+00:00"
+        "date": "2026-12-16T15:00:10+00:00"
       },
       {
         "titre": "[MàJ] Vulnérabilité dans les produits Ivanti (09 janvier 2025)",
