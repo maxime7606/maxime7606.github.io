@@ -1,7 +1,13 @@
 {
-  "maj": "2026-12-16T16:27:06.053240+00:00",
+  "maj": "2026-12-17T12:01:18.512038+00:00",
   "categories": {
     "dev": [
+      {
+        "titre": "Upcoming Critical PHP Security Release",
+        "lien": "https://www.php.net/index.php#2026-12-16-1",
+        "source": "PHP.net",
+        "date": "2026-12-16T18:30:14+00:00"
+      },
       {
         "titre": "Symfony UX 3.9.1 and 2.36.5 released",
         "lien": "https://symfony.com/blog/symfony-ux-3-9-1-and-2-36-5-released?utm_source=Symfony%20Blog%20Feed&utm_medium=feed",
@@ -13,26 +19,20 @@
         "lien": "https://symfony.com/blog/cve-2026-153407-information-disclosure-in-symfony-ux-live-component-via-the-fingerprint-of-child-components?utm_source=Symfony%20Blog%20Feed&utm_medium=feed",
         "source": "Symfony",
         "date": "2026-12-16T10:33:26+00:00"
-      },
-      {
-        "titre": "Balcan PHP 2027",
-        "lien": "https://www.php.net/conferences/index.php#2026-12-08-1",
-        "source": "PHP.net",
-        "date": "2026-12-08T11:50:00+00:00"
       }
     ],
     "cyber": [
       {
-        "titre": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
-        "lien": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
+        "titre": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
+        "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
         "source": "BleepingComputer",
-        "date": "2026-12-16T15:28:51+00:00"
+        "date": "2026-12-17T11:19:46+00:00"
       },
       {
-        "titre": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
-        "lien": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
+        "titre": "New GhostBroker Android malware uses 133 exploits to root devices",
+        "lien": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
         "source": "BleepingComputer",
-        "date": "2026-12-16T15:00:10+00:00"
+        "date": "2026-12-17T10:00:00+00:00"
       },
       {
         "titre": "[MàJ] Vulnérabilité dans les produits Ivanti (09 janvier 2025)",
