@@ -1,7 +1,13 @@
 {
-  "maj": "2026-12-17T12:01:18.512038+00:00",
+  "maj": "2026-12-18T11:43:28.897912+00:00",
   "categories": {
     "dev": [
+      {
+        "titre": "PHP 8.2.37, PHP 8.3.38, PHP 8.4.29, PHP 8.5.14, and PHP 8.6.1 Released!",
+        "lien": "https://www.php.net/index.php#2026-12-17-1",
+        "source": "PHP.net",
+        "date": "2026-12-17T14:00:00+00:00"
+      },
       {
         "titre": "Upcoming Critical PHP Security Release",
         "lien": "https://www.php.net/index.php#2026-12-16-1",
@@ -13,32 +19,26 @@
         "lien": "https://symfony.com/blog/symfony-ux-3-9-1-and-2-36-5-released?utm_source=Symfony%20Blog%20Feed&utm_medium=feed",
         "source": "Symfony",
         "date": "2026-12-16T10:41:00+00:00"
-      },
-      {
-        "titre": "CVE-2026-153407 Information Disclosure in symfony/ux-live-component via the Fingerprint of Child Components",
-        "lien": "https://symfony.com/blog/cve-2026-153407-information-disclosure-in-symfony-ux-live-component-via-the-fingerprint-of-child-components?utm_source=Symfony%20Blog%20Feed&utm_medium=feed",
-        "source": "Symfony",
-        "date": "2026-12-16T10:33:26+00:00"
       }
     ],
     "cyber": [
       {
-        "titre": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
-        "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
+        "titre": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+        "lien": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
         "source": "BleepingComputer",
-        "date": "2026-12-17T11:19:46+00:00"
+        "date": "2026-12-18T11:24:48+00:00"
       },
       {
-        "titre": "New GhostBroker Android malware uses 133 exploits to root devices",
-        "lien": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
+        "titre": "Deloitte data breach exposed info of nearly 390,000 employees",
+        "lien": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
         "source": "BleepingComputer",
-        "date": "2026-12-17T10:00:00+00:00"
+        "date": "2026-12-18T10:20:40+00:00"
       },
       {
-        "titre": "[MàJ] Vulnérabilité dans les produits Ivanti (09 janvier 2025)",
-        "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2025-ALE-001/",
+        "titre": "[MàJ] Vulnérabilité dans les produits Fortinet (14 janvier 2025)",
+        "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2025-ALE-002/",
         "source": "CERT-FR",
-        "date": "2025-01-09T00:00:00+00:00"
+        "date": "2025-01-14T00:00:00+00:00"
       }
     ]
   }
