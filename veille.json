@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-18T11:43:28.897912+00:00",
+  "maj": "2026-12-19T11:11:34.016288+00:00",
   "categories": {
     "dev": [
       {
@@ -23,22 +23,22 @@
     ],
     "cyber": [
       {
-        "titre": "New Barracuda ESG vulnerability exploited in zero-day attacks",
-        "lien": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+        "titre": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+        "lien": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
         "source": "BleepingComputer",
-        "date": "2026-12-18T11:24:48+00:00"
+        "date": "2026-12-18T22:41:27+00:00"
       },
       {
-        "titre": "Deloitte data breach exposed info of nearly 390,000 employees",
-        "lien": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
+        "titre": "FreshBooks takes accounting platform offline after security threat",
+        "lien": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
         "source": "BleepingComputer",
-        "date": "2026-12-18T10:20:40+00:00"
+        "date": "2026-12-18T21:11:31+00:00"
       },
       {
-        "titre": "[MàJ] Vulnérabilité dans les produits Fortinet (14 janvier 2025)",
-        "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2025-ALE-002/",
+        "titre": "[MàJ] Vulnérabilité dans les produits Ivanti (03 avril 2025)",
+        "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2025-ALE-003/",
         "source": "CERT-FR",
-        "date": "2025-01-14T00:00:00+00:00"
+        "date": "2025-04-03T00:00:00+00:00"
       }
     ]
   }
