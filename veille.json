@@ -1,38 +1,38 @@
 {
-  "maj": "2026-12-19T11:11:34.016288+00:00",
+  "maj": "2026-12-20T11:20:03.107566+00:00",
   "categories": {
     "dev": [
+      {
+        "titre": "A Week of Symfony #1042 (December 14–20, 2026)",
+        "lien": "https://symfony.com/blog/a-week-of-symfony-1042-december-14-20-2026?utm_source=Symfony%20Blog%20Feed&utm_medium=feed",
+        "source": "Symfony",
+        "date": "2026-12-20T08:31:00+00:00"
+      },
+      {
+        "titre": "Twig 3.32.0 released",
+        "lien": "https://symfony.com/blog/twig-3-32-0-released?utm_source=Symfony%20Blog%20Feed&utm_medium=feed",
+        "source": "Symfony",
+        "date": "2026-12-19T18:49:00+00:00"
+      },
       {
         "titre": "PHP 8.2.37, PHP 8.3.38, PHP 8.4.29, PHP 8.5.14, and PHP 8.6.1 Released!",
         "lien": "https://www.php.net/index.php#2026-12-17-1",
         "source": "PHP.net",
         "date": "2026-12-17T14:00:00+00:00"
-      },
-      {
-        "titre": "Upcoming Critical PHP Security Release",
-        "lien": "https://www.php.net/index.php#2026-12-16-1",
-        "source": "PHP.net",
-        "date": "2026-12-16T18:30:14+00:00"
-      },
-      {
-        "titre": "Symfony UX 3.9.1 and 2.36.5 released",
-        "lien": "https://symfony.com/blog/symfony-ux-3-9-1-and-2-36-5-released?utm_source=Symfony%20Blog%20Feed&utm_medium=feed",
-        "source": "Symfony",
-        "date": "2026-12-16T10:41:00+00:00"
       }
     ],
     "cyber": [
       {
-        "titre": "Quest Diagnostics breach exposes health data of 2.45 million patients",
-        "lien": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+        "titre": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+        "lien": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
         "source": "BleepingComputer",
-        "date": "2026-12-18T22:41:27+00:00"
+        "date": "2026-12-19T15:26:32+00:00"
       },
       {
-        "titre": "FreshBooks takes accounting platform offline after security threat",
-        "lien": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+        "titre": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+        "lien": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
         "source": "BleepingComputer",
-        "date": "2026-12-18T21:11:31+00:00"
+        "date": "2026-12-19T15:17:34+00:00"
       },
       {
         "titre": "[MàJ] Vulnérabilité dans les produits Ivanti (03 avril 2025)",
