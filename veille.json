@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-24T12:54:56.573237+00:00",
+  "maj": "2026-12-25T12:46:58.084872+00:00",
   "categories": {
     "dev": [
       {
@@ -23,22 +23,22 @@
     ],
     "cyber": [
       {
-        "titre": "Microsoft shares mitigations for unpatched Windows SMB flaw",
-        "lien": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+        "titre": "Singapore healthcare data breach impacts 1.1 million people",
+        "lien": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
         "source": "BleepingComputer",
-        "date": "2026-12-24T10:50:25+00:00"
+        "date": "2026-12-24T20:35:45+00:00"
       },
       {
-        "titre": "MongoDB warns of critical flaw enabling admin password resets",
-        "lien": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+        "titre": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+        "lien": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
         "source": "BleepingComputer",
-        "date": "2026-12-24T09:49:51+00:00"
+        "date": "2026-12-24T14:00:43+00:00"
       },
       {
-        "titre": "[MàJ] Vulnérabilité dans les produits Ivanti (03 avril 2025)",
-        "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2025-ALE-003/",
+        "titre": "Activités de post-exploitation dans Fortinet FortiGate (11 avril 2025)",
+        "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2025-ALE-004/",
         "source": "CERT-FR",
-        "date": "2025-04-03T00:00:00+00:00"
+        "date": "2025-04-11T00:00:00+00:00"
       }
     ]
   }
