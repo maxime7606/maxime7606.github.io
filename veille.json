@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-25T12:46:58.084872+00:00",
+  "maj": "2026-12-26T12:03:21.954553+00:00",
   "categories": {
     "dev": [
       {
@@ -23,16 +23,16 @@
     ],
     "cyber": [
       {
+        "titre": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+        "lien": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+        "source": "BleepingComputer",
+        "date": "2026-12-25T15:21:32+00:00"
+      },
+      {
         "titre": "Singapore healthcare data breach impacts 1.1 million people",
         "lien": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
         "source": "BleepingComputer",
         "date": "2026-12-24T20:35:45+00:00"
-      },
-      {
-        "titre": "KFC Japan warns of data breach affecting up to 17.45 million customers",
-        "lien": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
-        "source": "BleepingComputer",
-        "date": "2026-12-24T14:00:43+00:00"
       },
       {
         "titre": "Activités de post-exploitation dans Fortinet FortiGate (11 avril 2025)",
