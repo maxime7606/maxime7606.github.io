@@ -1,18 +1,18 @@
 {
-  "maj": "2026-12-26T12:03:21.954553+00:00",
+  "maj": "2026-12-27T12:17:38.381847+00:00",
   "categories": {
     "dev": [
+      {
+        "titre": "A Week of Symfony #1043 (December 21–27, 2026)",
+        "lien": "https://symfony.com/blog/a-week-of-symfony-1043-december-21-27-2026?utm_source=Symfony%20Blog%20Feed&utm_medium=feed",
+        "source": "Symfony",
+        "date": "2026-12-27T08:11:00+00:00"
+      },
       {
         "titre": "Symfony: The Fast Track, now for Symfony 8.2",
         "lien": "https://symfony.com/blog/symfony-the-fast-track-now-for-symfony-8-2?utm_source=Symfony%20Blog%20Feed&utm_medium=feed",
         "source": "Symfony",
         "date": "2026-12-22T08:26:00+00:00"
-      },
-      {
-        "titre": "Symfony 8.2 curated new features",
-        "lien": "https://symfony.com/blog/symfony-8-2-curated-new-features?utm_source=Symfony%20Blog%20Feed&utm_medium=feed",
-        "source": "Symfony",
-        "date": "2026-12-21T12:42:00+00:00"
       },
       {
         "titre": "PHP 8.2.37, PHP 8.3.38, PHP 8.4.29, PHP 8.5.14, and PHP 8.6.1 Released!",
@@ -23,16 +23,16 @@
     ],
     "cyber": [
       {
-        "titre": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
-        "lien": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+        "titre": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+        "lien": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
         "source": "BleepingComputer",
-        "date": "2026-12-25T15:21:32+00:00"
+        "date": "2026-12-26T16:49:38+00:00"
       },
       {
-        "titre": "Singapore healthcare data breach impacts 1.1 million people",
-        "lien": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+        "titre": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+        "lien": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
         "source": "BleepingComputer",
-        "date": "2026-12-24T20:35:45+00:00"
+        "date": "2026-12-26T15:32:34+00:00"
       },
       {
         "titre": "Activités de post-exploitation dans Fortinet FortiGate (11 avril 2025)",
