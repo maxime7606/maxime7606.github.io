@@ -1,18 +1,18 @@
 {
-  "maj": "2026-12-27T12:17:38.381847+00:00",
+  "maj": "2026-12-28T15:00:14.088969+00:00",
   "categories": {
     "dev": [
+      {
+        "titre": "Symfony 2026 Year in Review",
+        "lien": "https://symfony.com/blog/symfony-2026-year-in-review?utm_source=Symfony%20Blog%20Feed&utm_medium=feed",
+        "source": "Symfony",
+        "date": "2026-12-28T10:52:00+00:00"
+      },
       {
         "titre": "A Week of Symfony #1043 (December 21–27, 2026)",
         "lien": "https://symfony.com/blog/a-week-of-symfony-1043-december-21-27-2026?utm_source=Symfony%20Blog%20Feed&utm_medium=feed",
         "source": "Symfony",
         "date": "2026-12-27T08:11:00+00:00"
-      },
-      {
-        "titre": "Symfony: The Fast Track, now for Symfony 8.2",
-        "lien": "https://symfony.com/blog/symfony-the-fast-track-now-for-symfony-8-2?utm_source=Symfony%20Blog%20Feed&utm_medium=feed",
-        "source": "Symfony",
-        "date": "2026-12-22T08:26:00+00:00"
       },
       {
         "titre": "PHP 8.2.37, PHP 8.3.38, PHP 8.4.29, PHP 8.5.14, and PHP 8.6.1 Released!",
@@ -23,16 +23,16 @@
     ],
     "cyber": [
       {
-        "titre": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
-        "lien": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+        "titre": "Microsoft to disable Exchange Online basic auth by default in January",
+        "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
         "source": "BleepingComputer",
-        "date": "2026-12-26T16:49:38+00:00"
+        "date": "2026-12-28T14:39:18+00:00"
       },
       {
-        "titre": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
-        "lien": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+        "titre": "Microsoft Teams now lets admins block custom file extensions",
+        "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
         "source": "BleepingComputer",
-        "date": "2026-12-26T15:32:34+00:00"
+        "date": "2026-12-28T13:28:56+00:00"
       },
       {
         "titre": "Activités de post-exploitation dans Fortinet FortiGate (11 avril 2025)",
