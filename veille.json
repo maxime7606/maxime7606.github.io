@@ -1,18 +1,18 @@
 {
-  "maj": "2026-12-28T15:00:14.088969+00:00",
+  "maj": "2026-12-29T14:09:07.869711+00:00",
   "categories": {
     "dev": [
+      {
+        "titre": "Back Symfony Like TYPO3 Does: Symfony 7.4 LTS Gets Security Fixes Until 2032",
+        "lien": "https://symfony.com/blog/back-symfony-like-typo3-does-symfony-7-4-lts-gets-security-fixes-until-2032?utm_source=Symfony%20Blog%20Feed&utm_medium=feed",
+        "source": "Symfony",
+        "date": "2026-12-29T12:30:00+00:00"
+      },
       {
         "titre": "Symfony 2026 Year in Review",
         "lien": "https://symfony.com/blog/symfony-2026-year-in-review?utm_source=Symfony%20Blog%20Feed&utm_medium=feed",
         "source": "Symfony",
         "date": "2026-12-28T10:52:00+00:00"
-      },
-      {
-        "titre": "A Week of Symfony #1043 (December 21–27, 2026)",
-        "lien": "https://symfony.com/blog/a-week-of-symfony-1043-december-21-27-2026?utm_source=Symfony%20Blog%20Feed&utm_medium=feed",
-        "source": "Symfony",
-        "date": "2026-12-27T08:11:00+00:00"
       },
       {
         "titre": "PHP 8.2.37, PHP 8.3.38, PHP 8.4.29, PHP 8.5.14, and PHP 8.6.1 Released!",
@@ -23,16 +23,16 @@
     ],
     "cyber": [
       {
-        "titre": "Microsoft to disable Exchange Online basic auth by default in January",
-        "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
+        "titre": "Red Hat takes Ansible Galaxy offline following security breach",
+        "lien": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
         "source": "BleepingComputer",
-        "date": "2026-12-28T14:39:18+00:00"
+        "date": "2026-12-29T12:28:42+00:00"
       },
       {
-        "titre": "Microsoft Teams now lets admins block custom file extensions",
-        "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
+        "titre": "Microsoft Defender fails to block malicious sites on iPhones",
+        "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
         "source": "BleepingComputer",
-        "date": "2026-12-28T13:28:56+00:00"
+        "date": "2026-12-29T10:56:50+00:00"
       },
       {
         "titre": "Activités de post-exploitation dans Fortinet FortiGate (11 avril 2025)",
